@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>Create User - IT Admin Panel</title></head>
+<body>
+    <h1>Create User</h1>
+    <nav>
+        <a href="/dashboard">Dashboard</a> |
+        <a href="/users">Users</a> |
+        <a href="/reset-password">Reset Password</a> |
+        <a href="/login">Logout</a>
+    </nav>
+    <hr>
+
+    {% if message %}
+    <p><strong>{{ message }}</strong></p>
+    {% endif %}
+
+    <form method="post" action="/create-user">
+        <label>Name: <input type="text" name="name" required></label><br><br>
+        <label>Email: <input type="email" name="email" required></label><br><br>
+        <button type="submit">Create User</button>
+    </form>
+</body>
+</html>

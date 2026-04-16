@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head><title>Users - IT Admin Panel</title></head>
+<body>
+    <h1>Users</h1>
+    <nav>
+        <a href="/dashboard">Dashboard</a> |
+        <a href="/create-user">Create User</a> |
+        <a href="/reset-password">Reset Password</a> |
+        <a href="/login">Logout</a>
+    </nav>
+    <hr>
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+        {% for user in users %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ user.name }}</td>
+            <td>{{ user.email }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/create-user">+ Add New User</a>
+</body>
+</html>

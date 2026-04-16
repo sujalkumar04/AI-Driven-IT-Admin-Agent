@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+openai
+playwright
+python-dotenv
+slack_bolt
